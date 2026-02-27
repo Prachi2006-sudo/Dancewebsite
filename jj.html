@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Just Dance Studio</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to right, #111, #1f1f1f);
+    color: #fff;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+.left {
+    width: 60%;
+}
+
+.logo {
+    width: 190px;
+    border-radius: 50%;
+    box-shadow: 0 0 20px purple;
+    margin-right: 60px;
+position:absolute;
+}
+
+h1 {
+    color: gold;
+    font-size: 48px;
+    margin: 10px 0;
+text-align:center;
+}
+
+.tagline {
+    font-size: 22px;
+    margin-right: auto;
+padding-center:40px;
+text-align:center;
+justify-content:center;
+
+}
+
+.highlight {
+    color: gold;
+    font-weight: 600;
+text-align:center;
+
+}
+
+ul {
+    list-style: none;
+    padding: 60;
+    font-size: 20px;
+text-align:center;
+}
+
+ul li {
+    margin-top: 50;
+text-align:center;
+
+
+
+}
+
+.contact {
+    margin-top: 25px;
+    font-size: 20px;
+}
+
+.contact span {
+    display: block;
+    margin: 8px 0;
+}
+
+.location {
+    color: gold;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.qr img {
+    width: 250px;
+    border: 5px solid #fff;
+    border-radius: 10px;
+}
+/* NAVBAR */
+nav{
+    background:#222;
+    padding:12px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:15px;
+    text-decoration:none;
+    font-size:18px;
+}
+header{
+    background:#b8860b;
+    color:black;
+    text-align:center;
+    padding:20px;
+}
+.classes{
+    padding:40px;
+    text-align:center;
+}
+
+.card-container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+}
+
+.card{
+    background:black;
+    width:280px;
+    border-radius:12px;
+    box-shadow:0 0 12px rgba(0,0,0,0.2);
+    overflow:hidden;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card h3{
+    background:#b8860b;
+    color:white;
+    margin:0;
+    padding:12px;
+}
+
+.card p{
+    padding:10px;
+}
+
+button{
+    background:red;
+    color:white;
+    border:none;
+    padding:10px 18px;
+    margin:10px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+
+
+
+</style>
+</head>
+
+<body>
+<header>
+<h1 style="color:black;">JUST DANCE STUDIO </h1>
+<p>Feel the beat, Move your feet</p>
+</header>
+
+<nav>
+<a href="jj.hmtl">Home</a>
+<a href="123.html">Class</a>
+<a href="pppp.html">Contact</a>
+<a href="fead.html">Feedback</a>
+</nav>
+
+<div class="container">
+    
+    <div class="left">
+        <!-- Replace logo.png with your logo image -->
+        <img src="new.jpeg" class="logo" alt="JDS Logo">
+
+        <h1>JUST DANCE STUDIO</h1>
+
+
+        <div class="tagline">
+            <span class="highlight">Dance</span> • 
+            <span class="highlight">Events</span> • 
+            <span class="highlight">Video Editing</span>
+        </div>
+
+        <h2 class="highlight">Choreography Specialization:</h2>
+
+        <ul>
+            <li>• Mahila Sangeet</li>
+            <li>• School Annual Function</li>
+            <li>• Wedding & Corporate Events</li>
+        </ul>
+
+        <div class="contact">
+            <span>📞 +91 6265 779102</span>
+            <span>📞 +91 6266 797423</span>
+            <div class="location">📍 Indore, MP</div>
+        </div>
+    </div>
+
+    <div class="qr">
+        <!-- Replace qr.png with your QR image -->
+        <img src="qr.jpeg">
+    </div>
+
+</div>
+<section class="classes">
+
+<div class="card-container">
+
+<div class="card">
+<img src="annual.jpeg">
+<h3>anual function</h3>
+<a href="vido.html"><button onclick="join()">click me</button></a>
+</div>
+<div class="card">
+<img src="wedd.jpeg">
+<h3>mahila sangeet</h3>
+<a href="vido2.html"><button onclick="join()">click me</button></a>
+</div>
+<div class="card">
+<img src="regular.jpeg">
+<h3>Regular classes</h3>
+<a href="vido3.html"><button onclick="join()">click me</button></a>
+</div>
+
+</body>
+</html>
